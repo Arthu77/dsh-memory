@@ -1,0 +1,4 @@
+# dsh-memory bundle patch: one insert registering the dual-face plugin.
+- insert:
+    - id: dsh-memory
+      name: 'dsh-memory'

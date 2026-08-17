@@ -1,0 +1,53 @@
+{
+  "name": "dsh-memory",
+  "version": "1.0.0",
+  "description": "DeepSeek Harness dual-face plugin: persistent categorized memory. The model proactively remembers stable user facts (profile, work habits, tech stack, projects, environment, communication preferences) into a durable store; a compact digest is injected at each session start; a settings page (设置 → 记忆管理) manages entries by category.",
+  "keywords": [
+    "dsh-plugin",
+    "deepseek",
+    "harness",
+    "dsh",
+    "cordis",
+    "plugin",
+    "memory",
+    "remember",
+    "settings"
+  ],
+  "type": "module",
+  "main": "lib/index.js",
+  "exports": {
+    ".": "./lib/index.js",
+    "./client": "./lib/client.js",
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "lib",
+    "cordis.patch.yml",
+    "README.md",
+    "LICENSE"
+  ],
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Arthu77/dsh-memory.git"
+  },
+  "homepage": "https://github.com/Arthu77/dsh-memory",
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "inject": [
+        "@deepseek-ai/dsh-client-ui-slots"
+      ]
+    }
+  },
+  "peerDependencies": {
+    "@deepseek-ai/cordis": "^4.0.1",
+    "@deepseek-ai/dsh-tools": "*",
+    "@deepseek-ai/dsh-storage-domain": "*",
+    "zod": "*",
+    "react": "^18.2.0"
+  }
+}
