@@ -41,6 +41,14 @@ memory(action="delete", id="...")
 - 上限控制：每条 ≤ 500 字，总量 ≤ 200 条。
 - 只在用户透露稳定信息时写入；临时任务细节不记。
 
+## 可选：设置导航图标补丁
+
+设置导航的图标由官方 shell（`dsh-client-ui-settings-general`）按设置项 id 硬编码分发，未知 id 一律显示齿轮。"记忆管理"想显示人脑（思考）图标，需要给 shell 打一个小补丁（**dsh 升级后会被覆盖，用脚本一键重打**）：
+
+```bash
+node scripts/patch-navicon.mjs
+```
+
 ## License
 
 MIT
